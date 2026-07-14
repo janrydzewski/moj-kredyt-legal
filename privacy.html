@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Polityka prywatności — Mój Kredyt</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      max-width: 42rem;
+      margin: 2rem auto;
+      padding: 0 1.25rem;
+      color: #1a1a1a;
+      background: #fff;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e8e8e8; background: #111; }
+      a { color: #7eb8ff; }
+    }
+    h1 { font-size: 1.5rem; margin-bottom: 0.25rem; }
+    h2 { font-size: 1.1rem; margin-top: 1.75rem; }
+    .meta { color: #666; font-size: 0.9rem; margin-bottom: 2rem; }
+    ul { padding-left: 1.25rem; }
+    a { color: #0b57d0; }
+  </style>
+</head>
+<body>
+  <h1>Polityka prywatności</h1>
+  <p class="meta">Aplikacja mobilna „Mój Kredyt” · ostatnia aktualizacja: 13 lipca 2026 · <a href="privacy-en.html">English</a></p>
+
+  <p>Mój Kredyt to tracker nadpłat kredytu hipotecznego. Nie łączymy się z Twoim bankiem i nie świadczymy doradztwa finansowego. Poniżej opisujemy, jakie dane przetwarzamy i po co.</p>
+
+  <h2>1. Administrator danych</h2>
+  <p>Administratorem danych osobowych jest właściciel aplikacji Mój Kredyt. Kontakt: <a href="mailto:jrydzewski.contact@gmail.com">jrydzewski.contact@gmail.com</a>.</p>
+
+  <h2>2. Zasada local-first</h2>
+  <p>Aplikacja działa w pełni bez konta. Dane kredytu i nadpłat są domyślnie przechowywane wyłącznie na Twoim urządzeniu (lokalna baza SQLite). Konto i synchronizacja z chmurą są opcjonalne.</p>
+
+  <h2>3. Jakie dane przetwarzamy</h2>
+  <ul>
+    <li><strong>Dane kredytu</strong> — kwoty, daty, oprocentowanie, harmonogram, bank (nazwa wybrana z listy), waluta.</li>
+    <li><strong>Nadpłaty</strong> — kwoty, daty, efekt (skrócenie okresu / obniżenie raty), opcjonalne notatki, reguły cykliczne.</li>
+    <li><strong>Dane konta (opcjonalnie)</strong> — adres e-mail oraz identyfikator użytkownika z Firebase Authentication (logowanie Google, Apple lub e-mail/hasło).</li>
+    <li><strong>Dane synchronizacji (opcjonalnie)</strong> — kopia powyższych danych w Google Cloud Firestore, powiązana z Twoim kontem.</li>
+    <li><strong>Dane diagnostyczne (awarie)</strong> — model urządzenia, wersja systemu i aplikacji, ślad stosu błędu (stack trace). Zbierane wyłącznie w wersji produkcyjnej, aby naprawiać crashy. Nie zawierają kwot kredytu, e-maili ani notatek.</li>
+  </ul>
+  <p>Nie zbieramy danych o położeniu, kontaktach, zdjęciach ani dostępie do kont bankowych.</p>
+
+  <h2>4. Cele i podstawy prawne (RODO)</h2>
+  <ul>
+    <li>Świadczenie funkcji aplikacji (tracker, obliczenia, historia) — art. 6 ust. 1 lit. b RODO.</li>
+    <li>Opcjonalna synchronizacja i kopia zapasowa w chmurze — art. 6 ust. 1 lit. a RODO (zgoda poprzez dobrowolne logowanie).</li>
+    <li>Lokalne powiadomienia o planowanych nadpłatach — art. 6 ust. 1 lit. b RODO; wymagają zgody systemowej na urządzeniu.</li>
+    <li>Raporty awarii (stabilność aplikacji) — art. 6 ust. 1 lit. f RODO (prawnie uzasadniony interes administratora).</li>
+  </ul>
+
+  <h2>5. Gdzie dane są przechowywane</h2>
+  <ul>
+    <li><strong>Urządzenie</strong> — lokalna baza danych (Drift/SQLite), do czasu usunięcia aplikacji lub użycia „Usuń wszystkie dane”.</li>
+    <li><strong>Chmura (opcjonalnie)</strong> — Firebase Authentication i Cloud Firestore (Google). Dane są izolowane per użytkownik (<code>users/{uid}/…</code>).</li>
+    <li><strong>Diagnostyka awarii</strong> — Firebase Crashlytics (Google), wyłącznie w buildach produkcyjnych. Raporty przechowywane przez Google zgodnie z ich polityką.</li>
+  </ul>
+
+  <h2>6. Udostępnianie danych</h2>
+  <p>Nie sprzedajemy ani nie udostępniamy danych reklamodawcom. Dane trafiają wyłącznie do:</p>
+  <ul>
+    <li>Google Firebase (autoryzacja i synchronizacja) — gdy korzystasz z konta;</li>
+    <li>Google Firebase Crashlytics (raporty awarii) — w wersji produkcyjnej aplikacji;</li>
+    <li>Apple / Google — wyłącznie w ramach logowania, zgodnie z ich politykami.</li>
+  </ul>
+
+  <h2>7. Twoje prawa</h2>
+  <p>Masz prawo do dostępu, sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia danych oraz wycofania zgody. W aplikacji:</p>
+  <ul>
+    <li><strong>Usuń wszystkie dane</strong> (Ustawienia) — kasuje dane lokalne; przy aktywnym koncie usuwa też kopię w chmurze i konto Firebase.</li>
+    <li>Możesz też napisać na <a href="mailto:jrydzewski.contact@gmail.com">jrydzewski.contact@gmail.com</a>.</li>
+  </ul>
+
+  <h2>8. Bezpieczeństwo</h2>
+  <p>Połączenia z chmurą są szyfrowane (HTTPS/TLS). Hasła e-mail obsługuje Firebase — aplikacja ich nie przechowuje. Dostęp do danych w Firestore ma wyłącznie zalogowany użytkownik (reguły bezpieczeństwa).</p>
+
+  <h2>9. Dzieci</h2>
+  <p>Aplikacja nie jest skierowana do osób poniżej 16 roku życia. Nie zbieramy świadomie danych dzieci.</p>
+
+  <h2>10. Zmiany</h2>
+  <p>Polityka może być aktualizowana. Data ostatniej zmiany widnieje na górze strony. Przy istotnych zmianach poinformujemy w aplikacji lub e-mailem.</p>
+
+  <h2>11. Skargi</h2>
+  <p>Masz prawo złożyć skargę do Prezesa UODO (Polska) lub właściwego organu nadzorczego w kraju zamieszkania.</p>
+</body>
+</html>

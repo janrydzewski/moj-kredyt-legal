@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Mój Kredyt</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      max-width: 42rem;
+      margin: 2rem auto;
+      padding: 0 1.25rem;
+      color: #1a1a1a;
+      background: #fff;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e8e8e8; background: #111; }
+      a { color: #7eb8ff; }
+    }
+    h1 { font-size: 1.5rem; margin-bottom: 0.25rem; }
+    h2 { font-size: 1.1rem; margin-top: 1.75rem; }
+    .meta { color: #666; font-size: 0.9rem; margin-bottom: 2rem; }
+    ul { padding-left: 1.25rem; }
+    a { color: #0b57d0; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="meta">Mój Kredyt mobile app · last updated: July 13, 2026 · <a href="privacy.html">Polski</a></p>
+
+  <p>Mój Kredyt is a mortgage overpayment tracker. We do not connect to your bank and do not provide financial advice. This policy explains what data we process and why.</p>
+
+  <h2>1. Data controller</h2>
+  <p>The data controller is the owner of the Mój Kredyt app. Contact: <a href="mailto:jrydzewski.contact@gmail.com">jrydzewski.contact@gmail.com</a>.</p>
+
+  <h2>2. Local-first principle</h2>
+  <p>The app works fully without an account. Loan and overpayment data is stored on your device by default (local SQLite database). Cloud sync is optional.</p>
+
+  <h2>3. Data we process</h2>
+  <ul>
+    <li><strong>Loan data</strong> — amounts, dates, interest rates, schedule, bank name (from a picker), currency.</li>
+    <li><strong>Overpayments</strong> — amounts, dates, effect (shorten term / lower installment), optional notes, recurring rules.</li>
+    <li><strong>Account data (optional)</strong> — email address and Firebase Authentication user ID (Google, Apple, or email/password sign-in).</li>
+    <li><strong>Sync data (optional)</strong> — a copy of the above in Google Cloud Firestore, linked to your account.</li>
+    <li><strong>Diagnostic data (crashes)</strong> — device model, OS and app version, error stack trace. Collected only in the production build to fix crashes. Does not include loan amounts, emails, or notes.</li>
+  </ul>
+  <p>We do not collect location, contacts, photos, or bank account access.</p>
+
+  <h2>4. Purposes and legal bases (GDPR)</h2>
+  <ul>
+    <li>Providing app features (tracker, calculations, history) — Art. 6(1)(b) GDPR.</li>
+    <li>Optional cloud backup and sync — Art. 6(1)(a) GDPR (consent via voluntary sign-in).</li>
+    <li>Local notifications for planned overpayments — Art. 6(1)(b) GDPR; requires device permission.</li>
+    <li>Crash reports (app stability) — Art. 6(1)(f) GDPR (legitimate interest of the controller).</li>
+  </ul>
+
+  <h2>5. Where data is stored</h2>
+  <ul>
+    <li><strong>Device</strong> — local database until you delete the app or use “Delete all data”.</li>
+    <li><strong>Cloud (optional)</strong> — Firebase Authentication and Cloud Firestore (Google). Data is isolated per user (<code>users/{uid}/…</code>).</li>
+    <li><strong>Crash diagnostics</strong> — Firebase Crashlytics (Google), production builds only. Reports stored by Google under their policy.</li>
+  </ul>
+
+  <h2>6. Sharing</h2>
+  <p>We do not sell data or share it with advertisers. Data goes only to:</p>
+  <ul>
+    <li>Google Firebase (auth and sync) — when you use an account;</li>
+    <li>Google Firebase Crashlytics (crash reports) — in the production app build;</li>
+    <li>Apple / Google — only for sign-in, under their policies.</li>
+  </ul>
+
+  <h2>7. Your rights</h2>
+  <p>You may access, rectify, erase, restrict, port, or withdraw consent. In the app:</p>
+  <ul>
+    <li><strong>Delete all data</strong> (Settings) — wipes local data; with an active account also removes cloud copy and Firebase account.</li>
+    <li>Email <a href="mailto:jrydzewski.contact@gmail.com">jrydzewski.contact@gmail.com</a>.</li>
+  </ul>
+
+  <h2>8. Security</h2>
+  <p>Cloud connections use HTTPS/TLS. Email passwords are handled by Firebase — the app does not store them. Firestore rules restrict access to the signed-in user only.</p>
+
+  <h2>9. Children</h2>
+  <p>The app is not directed at children under 16. We do not knowingly collect children’s data.</p>
+
+  <h2>10. Changes</h2>
+  <p>This policy may be updated. The date at the top reflects the latest version. Material changes will be communicated in the app or by email.</p>
+
+  <h2>11. Complaints</h2>
+  <p>You may lodge a complaint with your local data protection authority.</p>
+</body>
+</html>
