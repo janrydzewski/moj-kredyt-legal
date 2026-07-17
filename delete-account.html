@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Usuwanie konta i danych - Mój Kredyt</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+      }
+      body {
+        font-family:
+          system-ui,
+          -apple-system,
+          sans-serif;
+        line-height: 1.6;
+        max-width: 42rem;
+        margin: 2rem auto;
+        padding: 0 1.25rem;
+        color: #1a1a1a;
+        background: #fff;
+      }
+      @media (prefers-color-scheme: dark) {
+        body {
+          color: #e8e8e8;
+          background: #111;
+        }
+        a {
+          color: #7eb8ff;
+        }
+      }
+      h1 {
+        font-size: 1.5rem;
+        margin-bottom: 0.25rem;
+      }
+      h2 {
+        font-size: 1.1rem;
+        margin-top: 1.75rem;
+      }
+      .meta {
+        color: #666;
+        font-size: 0.9rem;
+        margin-bottom: 2rem;
+      }
+      ol,
+      ul {
+        padding-left: 1.25rem;
+      }
+      a {
+        color: #0b57d0;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Usuwanie konta i danych</h1>
+    <p class="meta">
+      Aplikacja mobilna „Mój Kredyt” · ostatnia aktualizacja: 17 lipca 2026 ·
+      <a href="delete-account-en.html">English</a>
+    </p>
+
+    <p>
+      Konto w aplikacji Mój Kredyt jest opcjonalne. Poniżej opisujemy, jak
+      trwale usunąć konto oraz powiązane z nim dane.
+    </p>
+
+    <h2>1. Usunięcie w aplikacji (zalecane)</h2>
+    <ol>
+      <li>Otwórz aplikację <strong>Mój Kredyt</strong>.</li>
+      <li>Przejdź do <strong>Ustawienia</strong>.</li>
+      <li>
+        W sekcji danych / konta wybierz
+        <strong>Usuń wszystkie dane</strong>.
+      </li>
+      <li>Potwierdź usunięcie.</li>
+    </ol>
+    <p>
+      Jeśli jesteś zalogowany/a, operacja usuwa dane z urządzenia i z chmury
+      oraz trwale kasuje konto. Jeśli nie masz konta, usuwa wyłącznie dane
+      lokalne na tym urządzeniu.
+    </p>
+
+    <h2>2. Usunięcie bez dostępu do aplikacji</h2>
+    <p>
+      Napisz na
+      <a
+        href="mailto:jrydzewski.contact@gmail.com?subject=Usunięcie%20konta%20Mój%20Kredyt"
+        >jrydzewski.contact@gmail.com</a
+      >
+      z tematem „Usunięcie konta Mój Kredyt” i podaj adres e-mail powiązany z
+      kontem. Zweryfikujemy żądanie i usuniemy konto oraz dane w chmurze.
+    </p>
+
+    <h2>3. Co zostanie usunięte</h2>
+    <ul>
+      <li>
+        Dane kredytu i nadpłat (kwoty, daty, oprocentowanie, plany, notatki) —
+        lokalnie i, przy aktywnym koncie, w chmurze (Firebase Firestore).
+      </li>
+      <li>
+        Konto użytkownika (Firebase Authentication) — e-mail oraz identyfikator
+        użytkownika.
+      </li>
+      <li>Metadane synchronizacji powiązane z kontem.</li>
+    </ul>
+
+    <h2>4. Co może zostać zachowane</h2>
+    <ul>
+      <li>
+        Anonimowe raporty awarii (Firebase Crashlytics) z wersji produkcyjnej —
+        bez powiązania z kontem, bez kwot kredytu i bez e-maila. Google może
+        przechowywać je zgodnie ze swoją polityką przez ograniczony czas.
+      </li>
+      <li>
+        Kopie zapasowe systemów Google (Firebase) mogą być usuwane z opóźnieniem
+        technicznym typowym dla infrastruktury chmurowej (zwykle do kilku dni).
+      </li>
+    </ul>
+
+    <h2>5. Kontakt</h2>
+    <p>
+      Pytania:
+      <a href="mailto:jrydzewski.contact@gmail.com"
+        >jrydzewski.contact@gmail.com</a
+      >
+      ·
+      <a href="privacy.html">Polityka prywatności</a>
+    </p>
+  </body>
+</html>
